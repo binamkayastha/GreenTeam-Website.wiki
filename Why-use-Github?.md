@@ -11,5 +11,7 @@ Many of WPI's clubs websites are simply hosted on WPI's servers, and changes you
 
 By having a Github repository, you can clone the website to your own computer and test it before pushing. In addition to this, you are forced to double check, as you have to do git pull on the server for the code to be officially up.
 
+For more information on how to test the website on your computer, go to [Testing Locally] (https://github.com/binamkayastha/GreenTeam-Website/wiki/Testing-Locally).
+
 ## 3) No need for WinSCP
 With a Github project, you simply have to do a git pull on the server in order to see the changes, and don't need to deal with WinSCP, or any SCP client.
