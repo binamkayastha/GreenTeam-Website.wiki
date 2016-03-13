@@ -1,2 +1,2 @@
 # Welcome to the GreenTeam-Website wiki!
-Hello World!
+All information can be seen in the side bar.
